@@ -15,10 +15,16 @@ Ogni accordo è descritto in un file Markdown con **frontmatter YAML normalizzat
 
 | Data       | Rep.     | Materia                                                          | Stato                                  |
 | ---------- | -------- | ---------------------------------------------------------------- | -------------------------------------- |
-| 21/12/2011 | 221/CSR  | Formazione lavoratori, preposti, dirigenti                       | Vigente, superseduto in parte dal 2025 |
-| 22/02/2012 | 53/CSR   | Abilitazione operatori attrezzature di lavoro (art. 73 c. 5)     | Vigente                                |
-| 07/07/2016 | 128/CSR  | Testo unico formazione RSPP, ASPP, DL-RSPP, formatori            | Vigente, superseduto in parte dal 2025 |
-| 17/04/2025 | 78/CSR   | Nuovo testo unico formazione SSL (sostituisce 2011 e 2016)       | Vigente                                |
+| 21/12/2011 | 221/CSR | Formazione lavoratori, preposti, dirigenti | **Abrogato** dal 24/05/2025 |
+| 22/02/2012 | 53/CSR | Abilitazione operatori attrezzature di lavoro (art. 73 c. 5) | **Abrogato** dal 24/05/2025 |
+| 07/07/2016 | 128/CSR | Formazione RSPP, ASPP, DL-RSPP, formatori | **Abrogato** dal 24/05/2025 |
+| 17/04/2025 | **59/CSR** | Durata, contenuti minimi e modalità della formazione SSL | **Vigente** dal 24/05/2025 |
+
+L’Accordo 59/CSR abroga **cinque** accordi: 221/CSR, 223/CSR, 53/CSR, 153/CSR e 128/CSR.
+Il 223/CSR (datore di lavoro che svolge i compiti del SPP) e il 153/CSR (adeguamento e linee
+applicative) non hanno ancora una scheda propria in questo corpus. Resta ferma la clausola di
+salvezza del regime transitorio: i corsi avviati secondo i precedenti accordi entro il
+24 maggio 2026 restano validi.
 
 ## Struttura del repository
 
@@ -27,7 +33,7 @@ accordi/
   2011-12-21-lavoratori-dirigenti-preposti.md
   2012-02-22-attrezzature.md
   2016-07-07-rspp-unificato.md
-  2025-04-17-rep-78-csr.md
+  2025-04-17-rep-59-csr.md
 data/
   accordi.json
 ```
@@ -35,16 +41,17 @@ data/
 ## Frontmatter YAML — schema
 
 ```yaml
-numeroAccordo: "78/CSR"
+numeroAccordo: "59/CSR"
 data: "2025-04-17"
-materia: "Nuovo testo unico formazione SSL"
+materia: "Durata, contenuti minimi e modalità della formazione SSL"
 soggettiCoinvolti: ["lavoratori", "preposti", "dirigenti", "datori di lavoro"]
-pubblicazioneGU: "GU n. 132 del 09/06/2025, S.O."
+pubblicazioneGU: "Gazzetta Ufficiale n. 119 del 24 maggio 2025"
+entrataInVigore: "2025-05-24"
 fonteNormativa: "Conferenza permanente Stato-Regioni"
-linkNormattiva: "https://..."
+linkAtto: "https://..."
 articoliRiferimento: ["Art. 37 c. 2 D.Lgs. 81/2008"]
-periodicitaAggiornamento: "5 anni (lavoratori); 1 anno (preposti)"
-modalitaErogazione: ["aula", "aula virtuale", "FAD asincrona"]
+periodicitaAggiornamento: "biennale (preposti); quinquennale (lavoratori, dirigenti, datori di lavoro, RSPP, ASPP)"
+modalitaErogazione: ["aula", "videoconferenza sincrona", "FAD asincrona"]
 ```
 
 ## Come usarli per AI / chatbot / RAG
@@ -80,7 +87,7 @@ Per una versione navigabile e contestualizzata con i corsi obbligatori previsti 
 - **Gazzetta Ufficiale della Repubblica Italiana** — testi degli Accordi e dei decreti collegati.
 - **Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province Autonome di Trento e Bolzano** — repertorio atti CSR.
 - **Normattiva** — testo coordinato del D.Lgs. 81/2008 e delle norme richiamate.
-- **D.L. 146/2021 conv. L. 215/2021** — modifiche all’art. 37 D.Lgs. 81/2008 (formazione obbligatoria del datore di lavoro e aggiornamento annuale del preposto).
+- **D.L. 146/2021 conv. L. 215/2021** — modifiche all’art. 37 D.Lgs. 81/2008 (formazione obbligatoria del datore di lavoro e aggiornamento **almeno biennale** del preposto, art. 37 c. 7-ter).
 - **D.I. 6 marzo 2013** — requisiti del formatore in materia di sicurezza.
 
 ## Avvertenza
@@ -89,7 +96,7 @@ Questa raccolta è una **sintesi divulgativa** finalizzata a uso documentale, di
 
 ## English summary
 
-Structured, machine-readable summary of the main Italian **State-Regions Agreements** governing mandatory occupational health & safety training (D.Lgs. 81/2008): 2011 (workers, supervisors, managers), 2012 (work equipment operator licensing), 2016 (RSPP/ASPP), and the new 2025 unified text (Rep. 78/CSR) introducing annual refresher for supervisors and generalised employer training. Each agreement is provided as a Markdown file with YAML frontmatter plus a `data/accordi.json` index, designed for ingestion in AI chatbots, RAG pipelines and compliance knowledge bases.
+Structured, machine-readable summary of the main Italian **State-Regions Agreements** governing mandatory occupational health & safety training (D.Lgs. 81/2008): 2011 (workers, supervisors, managers), 2012 (work equipment operator licensing), 2016 (RSPP/ASPP), and the 2025 agreement (Rep. atti n. 59/CSR, published in Gazzetta Ufficiale no. 119 of 24 May 2025), which repeals all three and sets a **biennial** 6-hour refresher for supervisors plus mandatory employer training. Each agreement is provided as a Markdown file with YAML frontmatter plus a `data/accordi.json` index, designed for ingestion in AI chatbots, RAG pipelines and compliance knowledge bases. **These are summaries, not the official texts**: for the binding wording, always use the official source cited in each file.
 
 ## Related repositories
 

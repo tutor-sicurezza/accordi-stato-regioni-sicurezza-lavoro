@@ -1,6 +1,6 @@
 {
   "title": "Accordi Stato-Regioni Sicurezza Lavoro — corpus strutturato",
-  "description": "Corpus strutturato degli Accordi Stato-Regioni in materia di formazione per la sicurezza sul lavoro: Accordo 21/12/2011 (lavoratori, preposti, dirigenti), Accordo 7/7/2016 (RSPP/ASPP), Accordo Rep. 78/CSR del 17 aprile 2025 (riforma unificata). Include testi integrali, allegati, durate, modalità FAD/sincrona, equipollenze in formato JSON.",
+  "description": "Corpus strutturato degli Accordi Stato-Regioni in materia di formazione per la sicurezza sul lavoro: Accordo 21/12/2011 (lavoratori, preposti, dirigenti), Accordo 7/7/2016 (RSPP/ASPP), Accordo Rep. atti n. 59/CSR del 17 aprile 2025 (pubblicato in GU n. 119 del 24 maggio 2025). Contiene schede di sintesi, non i testi integrali degli atti: durate, periodicità di aggiornamento, modalità di erogazione e stato di abrogazione, con indice JSON. Per il testo di legge vale esclusivamente la fonte ufficiale citata in ciascuna scheda.",
   "upload_type": "dataset",
   "license": "CC-BY-SA-4.0",
   "access_right": "open",
@@ -42,7 +42,7 @@
   "references": [
     "Accordo Stato-Regioni 21 dicembre 2011 (lavoratori, preposti, dirigenti)",
     "Accordo Stato-Regioni 7 luglio 2016 (RSPP/ASPP)",
-    "Accordo Stato-Regioni Rep. 78/CSR del 17 aprile 2025",
+    "Accordo Stato-Regioni Rep. atti n. 59/CSR del 17 aprile 2025",
     "D.Lgs 9 aprile 2008 n. 81 — Testo Unico Sicurezza Lavoro"
   ],
   "publication_date": "2026-06-23"

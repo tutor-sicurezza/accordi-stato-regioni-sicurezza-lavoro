@@ -18,6 +18,15 @@ modalitaErogazione: ["aula", "pratica obbligatoria in presenza"]
 
 # Accordo Stato-Regioni 22/02/2012 — Abilitazione operatori attrezzature di lavoro
 
+> **Accordo abrogato.** Questo accordo (Rep. 53/CSR) è **abrogato** dall’Accordo Stato-Regioni
+> Rep. atti n. 59/CSR del 17 aprile 2025, con effetto dalla sua entrata in vigore, il
+> **24 maggio 2025** (GU n. 119 del 24/05/2025). La disciplina delle attrezzature è stata
+> **assorbita** nella Parte II punto 8 e, per gli aggiornamenti, nella Parte III punto 6 del
+> nuovo Accordo. Resta ferma la salvezza dei percorsi già effettuati e il regime transitorio,
+> che consentiva di avviare corsi secondo questo accordo entro il 24 maggio 2026.
+> La scheda è conservata a fini storici.
+
+
 ## Sommario
 
 Attuazione dell’art. 73, comma 5, del D.Lgs. 81/2008. L’Accordo identifica le **attrezzature di lavoro per il cui uso è richiesta una specifica abilitazione**, definendo per ciascuna i contenuti, la durata e le modalità del percorso formativo. È il riferimento per i corsi di abilitazione a carrelli elevatori, piattaforme di lavoro elevabili (PLE), gru, macchine movimento terra, trattori e altre attrezzature critiche.
