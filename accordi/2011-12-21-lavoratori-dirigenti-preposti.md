@@ -21,7 +21,7 @@ modalitaErogazione: ["aula", "FAD asincrona (parte teorica generale)", "blended"
 
 ## Sommario
 
-L’Accordo del 21 dicembre 2011, sottoscritto in sede di Conferenza permanente Stato-Regioni, attua l’art. 37, comma 2, del D.Lgs. 81/2008 disciplinando la **durata, i contenuti minimi e le modalità della formazione obbligatoria** di lavoratori, preposti e dirigenti in materia di sicurezza e salute sul lavoro. È il provvedimento di riferimento del sistema italiano della formazione SSL fino al recepimento del nuovo Accordo Rep. 78/CSR del 17/04/2025.
+L’Accordo del 21 dicembre 2011, sottoscritto in sede di Conferenza permanente Stato-Regioni, attua l’art. 37, comma 2, del D.Lgs. 81/2008 disciplinando la **durata, i contenuti minimi e le modalità della formazione obbligatoria** di lavoratori, preposti e dirigenti in materia di sicurezza e salute sul lavoro. È il provvedimento di riferimento del sistema italiano della formazione SSL fino alla sua abrogazione, disposta dall’Accordo Rep. atti n. 59/CSR del 17/04/2025 con effetto dal 24 maggio 2025.
 
 ## Articoli principali
 
@@ -37,7 +37,7 @@ L’Accordo del 21 dicembre 2011, sottoscritto in sede di Conferenza permanente 
 | Lavoratore rischio basso       | 4 h                 | 4 h                  | 8 h    | 6 h                    |
 | Lavoratore rischio medio       | 4 h                 | 8 h                  | 12 h   | 6 h                    |
 | Lavoratore rischio alto        | 4 h                 | 12 h                 | 16 h   | 6 h                    |
-| Preposto (in aggiunta)         | —                   | —                    | 8 h    | 6 h *(annuale dal 2025)* |
+| Preposto (in aggiunta)         | —                   | —                    | 8 h    | 6 h *(vedi nota)*        |
 | Dirigente                      | —                   | —                    | 16 h   | 6 h                    |
 
 ## Allegati
@@ -51,13 +51,13 @@ L’Accordo del 21 dicembre 2011, sottoscritto in sede di Conferenza permanente 
 
 - **Aula** (sempre ammessa per tutti i moduli).
 - **FAD asincrona** ammessa esclusivamente per la **formazione generale dei lavoratori** (4 ore) e per gli **aggiornamenti** di lavoratori, preposti e dirigenti.
-- **Aula virtuale / FAD sincrona** equiparata all’aula in presenza secondo l’interpretazione di Regioni e Province autonome consolidata dal 2020 e poi codificata dal nuovo Accordo 2025.
+- **Aula virtuale / FAD sincrona** equiparata all’aula in presenza secondo l’interpretazione di Regioni e Province autonome consolidata dal 2020 e poi codificata dall’Accordo 2025.
 - **Blended** (FAD asincrona generale + aula per la specifica).
 
 ## Periodicità di aggiornamento
 
 - **5 anni** per lavoratori, preposti e dirigenti (6 ore ciascuno).
-- Per il **preposto** il D.L. 146/2021 conv. L. 215/2021 ha introdotto l’obbligo di aggiornamento **biennale** poi confermato come **annuale** dal nuovo Accordo Stato-Regioni 17/04/2025 (Rep. 78/CSR).
+- Per il **preposto** il D.L. 146/2021 conv. L. 215/2021 ha introdotto all’art. 37, comma 7-ter, del D.Lgs. 81/2008 l’obbligo di aggiornamento **almeno biennale**, confermato come **biennale, di durata minima 6 ore**, dall’Accordo Stato-Regioni del 17/04/2025 (Rep. atti n. 59/CSR), Parte III punto 1.2. **Non è mai esistito un regime annuale**: una precedente versione di questa scheda lo affermava ed era errata.
 
 ## Sanzioni connesse (D.Lgs. 81/2008)
 

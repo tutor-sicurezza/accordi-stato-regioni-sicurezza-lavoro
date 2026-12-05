@@ -20,6 +20,15 @@ modalitaErogazione: ["aula", "FAD sincrona e asincrona (con limiti)", "blended"]
 
 # Accordo Stato-Regioni 07/07/2016 — Testo unico formazione RSPP, ASPP, DL-RSPP, formatori
 
+> **Accordo abrogato.** Questo accordo (Rep. 128/CSR) è **abrogato** dall’Accordo Stato-Regioni
+> Rep. atti n. 59/CSR del 17 aprile 2025, con effetto dalla sua entrata in vigore, il
+> **24 maggio 2025** (GU n. 119 del 24/05/2025). I percorsi RSPP e ASPP sono ora disciplinati
+> dalla Parte II punto 5 del nuovo Accordo (Modulo A 28 ore, Modulo B comune 48 ore,
+> Modulo C 24 ore) e gli aggiornamenti dalla Parte III punto 3 (ASPP 20 ore, RSPP 40 ore
+> per quinquennio). Resta ferma la salvezza dei percorsi già effettuati.
+> La scheda è conservata a fini storici.
+
+
 ## Sommario
 
 Provvedimento di **riordino e unificazione** dei precedenti accordi del 26/01/2006 (RSPP/ASPP) e del 21/12/2011 (DL-RSPP), oltre alla disciplina dei requisiti del **formatore in materia di sicurezza** prevista dal D.I. 6 marzo 2013. Definisce in un unico testo durate, contenuti, modalità erogative, esoneri e crediti formativi per tutte le figure professionali della prevenzione aziendale.

@@ -8,8 +8,10 @@
     "pubblicazioneGU": "GU n. 8 dell’11/01/2012, S.O. n. 11",
     "linkFonte": "https://www.gazzettaufficiale.it/eli/id/2012/01/11/12A00115/sg",
     "fileMd": "accordi/2011-12-21-lavoratori-dirigenti-preposti.md",
-    "vigente": true,
-    "supersedutoDa": "2025-04-17-rep-78-csr"
+    "vigente": false,
+    "abrogatoDal": "2025-05-24",
+    "notaAbrogazione": "Abrogato dall’Accordo Rep. 59/CSR del 17/04/2025 (Parte VII, Disposizioni finali) a decorrere dalla sua entrata in vigore.",
+    "supersedutoDa": "2025-04-17-rep-59-csr"
   },
   {
     "id": "2012-02-22-attrezzature",
@@ -20,31 +22,40 @@
     "pubblicazioneGU": "GU n. 60 del 12/03/2012, S.O. n. 47",
     "linkFonte": "https://www.gazzettaufficiale.it/eli/id/2012/03/12/12A02641/sg",
     "fileMd": "accordi/2012-02-22-attrezzature.md",
-    "vigente": true,
-    "supersedutoDa": null
+    "vigente": false,
+    "abrogatoDal": "2025-05-24",
+    "notaAbrogazione": "Abrogato dall’Accordo Rep. 59/CSR del 17/04/2025. La materia è assorbita nella Parte II punto 8 e, per gli aggiornamenti, nella Parte III punto 6.",
+    "supersedutoDa": "2025-04-17-rep-59-csr"
   },
   {
     "id": "2016-07-07-rspp-unificato",
     "numeroAccordo": "128/CSR",
     "data": "2016-07-07",
-    "materia": "Testo unico formazione RSPP, ASPP, DL-RSPP, formatori",
+    "materia": "Formazione RSPP, ASPP, DL-RSPP, formatori",
     "soggettiCoinvolti": ["RSPP", "ASPP", "datori di lavoro RSPP", "formatori"],
     "pubblicazioneGU": "GU n. 193 del 19/08/2016",
     "linkFonte": "https://www.gazzettaufficiale.it/eli/id/2016/08/19/16A06067/sg",
     "fileMd": "accordi/2016-07-07-rspp-unificato.md",
-    "vigente": true,
-    "supersedutoDa": "2025-04-17-rep-78-csr"
+    "vigente": false,
+    "abrogatoDal": "2025-05-24",
+    "notaAbrogazione": "Abrogato dall’Accordo Rep. 59/CSR del 17/04/2025 (Parte VII, Disposizioni finali).",
+    "supersedutoDa": "2025-04-17-rep-59-csr"
   },
   {
-    "id": "2025-04-17-rep-78-csr",
-    "numeroAccordo": "78/CSR",
+    "id": "2025-04-17-rep-59-csr",
+    "numeroAccordo": "59/CSR",
     "data": "2025-04-17",
-    "materia": "Nuovo testo unico formazione SSL (sostituisce 2011, parte del 2012, 2016)",
-    "soggettiCoinvolti": ["datori di lavoro", "dirigenti", "preposti", "lavoratori", "RSPP", "ASPP", "formatori"],
-    "pubblicazioneGU": "GU n. 132 del 09/06/2025, S.O.",
-    "linkFonte": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2025/seduta-del-17042025/atti/repertorio-atto-n-78csr/",
-    "fileMd": "accordi/2025-04-17-rep-78-csr.md",
+    "materia": "Durata, contenuti minimi e modalità della formazione SSL (lavoratori, preposti, dirigenti, datori di lavoro, RSPP/ASPP, coordinatori)",
+    "soggettiCoinvolti": ["datori di lavoro", "dirigenti", "preposti", "lavoratori", "RSPP", "ASPP", "coordinatori per la sicurezza"],
+    "pubblicazioneGU": "GU n. 119 del 24 maggio 2025",
+    "entrataInVigore": "2025-05-24",
+    "linkFonte": "https://www.statoregioni.it/media/owuphvgy/p-9-csr-atto-rep-n-59-17apr2025.pdf",
+    "linkMinistero": "https://www.lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione",
+    "fileMd": "accordi/2025-04-17-rep-59-csr.md",
     "vigente": true,
+    "abrogatoDal": null,
+    "notaAbrogazione": null,
+    "abroga": ["221/CSR", "223/CSR", "53/CSR", "153/CSR", "128/CSR"],
     "supersedutoDa": null
   }
 ]

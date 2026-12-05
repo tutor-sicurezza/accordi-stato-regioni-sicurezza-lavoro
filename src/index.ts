@@ -1,8 +1,9 @@
 // ============================================================
 // accordi-stato-regioni-sicurezza-lavoro
 // Indice TypeScript dei principali Accordi Stato-Regioni SSL.
-// I testi integrali (con frontmatter YAML) sono nei file Markdown
-// della cartella /accordi.
+// Le schede di sintesi (con frontmatter YAML) sono nei file Markdown
+// della cartella /accordi. Non sono i testi integrali degli atti:
+// per quelli vale esclusivamente la fonte ufficiale indicata in linkFonte.
 // ============================================================
 
 import accordiJson from '../data/accordi.json';
@@ -10,7 +11,7 @@ import accordiJson from '../data/accordi.json';
 export interface AccordoIndex {
   /** Slug stabile uguale al nome file Markdown senza estensione. */
   id: string;
-  /** Numero di repertorio Conferenza Stato-Regioni (es. "78/CSR"). */
+  /** Numero di repertorio Conferenza Stato-Regioni (es. "59/CSR"). */
   numeroAccordo: string;
   /** Data di sottoscrizione in formato ISO YYYY-MM-DD. */
   data: string;
@@ -28,6 +29,16 @@ export interface AccordoIndex {
   vigente: boolean;
   /** ID dell’accordo che lo sostituisce (null se nessuno). */
   supersedutoDa: string | null;
+  /** Data di entrata in vigore in formato ISO, quando determinata. */
+  entrataInVigore?: string;
+  /** Data ISO da cui l’accordo è abrogato (null se vigente). */
+  abrogatoDal?: string | null;
+  /** Nota che indica da quale atto e a che titolo è stato abrogato. */
+  notaAbrogazione?: string | null;
+  /** Numeri di repertorio degli accordi che questo atto abroga. */
+  abroga?: string[];
+  /** URL della pagina ministeriale, quando disponibile. */
+  linkMinistero?: string;
 }
 
 export const ACCORDI: ReadonlyArray<AccordoIndex> = accordiJson as AccordoIndex[];
@@ -44,4 +55,8 @@ export function getAccordiBySoggetto(soggetto: string): AccordoIndex[] {
 
 export function getAccordiVigenti(): AccordoIndex[] {
   return ACCORDI.filter((a) => a.vigente);
+}
+
+export function getAccordiAbrogati(): AccordoIndex[] {
+  return ACCORDI.filter((a) => !a.vigente);
 }
